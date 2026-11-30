@@ -1,0 +1,192 @@
+2026-11-30 21:27:57.082 [main] INFO  com.odev.irispca.IrisPcaApplication - Starting IrisPcaApplication using Java 27 with PID 19104 (C:\Users\esmau\Desktop\iris-pca-aop\target\classes started by esmau in C:\Users\esmau\Desktop\iris-pca-aop)
+2026-11-30 21:27:57.084 [main] INFO  com.odev.irispca.IrisPcaApplication - No active profile set, falling back to 1 default profile: "default"
+2026-11-30 21:27:57.916 [main] INFO  com.odev.irispca.IrisPcaApplication - Started IrisPcaApplication in 1.218 seconds (process running for 1.949)
+2026-11-30 21:27:57.923 [main] INFO  com.odev.irispca.IrisPcaApplication - === IRIS PCA & AOP UYGULAMASI BAŞLATILDI ===
+2026-11-30 21:27:57.926 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.loadDataset(..)
+2026-11-30 21:27:57.930 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: IrisPcaServiceImpl.loadDataset(..) | Execution Time: 1.143 ms
+2026-11-30 21:27:57.936 [main] INFO  c.o.irispca.aspect.ValidationAspect - [VALIDATION] Ham veri kontrol ediliyor...
+2026-11-30 21:27:57.936 [main] INFO  c.o.irispca.aspect.ValidationAspect - [VALIDATION] Veri doğrulama başarılı. Toplam satır: 150
+2026-11-30 21:27:57.936 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.preprocessData(..)
+2026-11-30 21:27:57.937 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: IrisPcaServiceImpl.preprocessData(..) | Execution Time: 0.356 ms
+2026-11-30 21:27:57.939 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.applyPca(..)
+2026-11-30 21:27:57.974 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: IrisPcaServiceImpl.applyPca(..) | Execution Time: 34.816 ms
+2026-11-30 21:27:57.975 [main] INFO  com.odev.irispca.IrisPcaApplication - PC1 Açıklanan Varyans: %72.96
+2026-11-30 21:27:57.975 [main] INFO  com.odev.irispca.IrisPcaApplication - PC2 Açıklanan Varyans: %22.85
+2026-11-30 21:27:57.975 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: PcaVisualization.visualizeAll(..)
+2026-11-30 21:27:58.997 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: PcaVisualization.visualizeAll(..) | Execution Time: 1021.966 ms
+2026-11-30 21:27:58.997 [main] INFO  com.odev.irispca.IrisPcaApplication - --- Hata Yönetimi (ExceptionAspect) Test Ediliyor ---
+2026-11-30 21:27:58.998 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.loadDataset(..)
+2026-11-30 21:27:59.000 [main] ERROR c.o.irispca.aspect.ExceptionAspect - [EXCEPTION LOG] Metot: IrisPcaServiceImpl.loadDataset(..) | Hata Türü: java.lang.IllegalArgumentException | Mesaj: Veri seti bulunamadı: olmayan_dosya.csv
+2026-11-30 21:27:59.001 [main] ERROR c.o.i.aspect.LoggingAndPerfAspect - [ABORT] Metot hata ile sonlandı: IrisPcaServiceImpl.loadDataset(..) | Geçen Süre: 2.671 ms
+2026-11-30 21:27:59.001 [main] INFO  com.odev.irispca.IrisPcaApplication - --- Hata Aspect tarafından yakalanıp loglandı, uygulama güvenle devam ediyor ---
+2026-11-30 21:27:59.002 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - 
+==================== PERFORMANS METRİKLERİ RAPORU ====================
+Metot Adı                                     | Count      | Total Time (ms) | Avg Time (ms)  
+-----------------------------------------------------------------------------------------------
+IrisPcaServiceImpl.applyPca(..)               | 1          | 34.816          | 34.816         
+PcaVisualization.visualizeAll(..)             | 1          | 1021.966        | 1021.966       
+IrisPcaServiceImpl.preprocessData(..)         | 1          | 0.356           | 0.356          
+IrisPcaServiceImpl.loadDataset(..)            | 1          | 1.143           | 1.143          
+===============================================================================================
+
+2026-11-30 21:27:59.952 [main] INFO  com.odev.irispca.IrisPcaApplication - Starting IrisPcaApplication using Java 27 with PID 7252 (C:\Users\esmau\Desktop\iris-pca-aop\target\classes started by esmau in C:\Users\esmau\Desktop\iris-pca-aop)
+2026-11-30 21:27:59.954 [main] INFO  com.odev.irispca.IrisPcaApplication - No active profile set, falling back to 1 default profile: "default"
+2026-11-30 21:28:00.722 [main] INFO  com.odev.irispca.IrisPcaApplication - Started IrisPcaApplication in 1.135 seconds (process running for 1.66)
+2026-11-30 21:28:00.726 [main] INFO  com.odev.irispca.IrisPcaApplication - === IRIS PCA & AOP UYGULAMASI BAŞLATILDI ===
+2026-11-30 21:28:00.729 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.loadDataset(..)
+2026-11-30 21:28:00.733 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: IrisPcaServiceImpl.loadDataset(..) | Execution Time: 1.683 ms
+2026-11-30 21:28:00.739 [main] INFO  c.o.irispca.aspect.ValidationAspect - [VALIDATION] Ham veri kontrol ediliyor...
+2026-11-30 21:28:00.739 [main] INFO  c.o.irispca.aspect.ValidationAspect - [VALIDATION] Veri doğrulama başarılı. Toplam satır: 150
+2026-11-30 21:28:00.740 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.preprocessData(..)
+2026-11-30 21:28:00.740 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: IrisPcaServiceImpl.preprocessData(..) | Execution Time: 0.301 ms
+2026-11-30 21:28:00.742 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.applyPca(..)
+2026-11-30 21:28:00.773 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: IrisPcaServiceImpl.applyPca(..) | Execution Time: 30.134 ms
+2026-11-30 21:28:00.773 [main] INFO  com.odev.irispca.IrisPcaApplication - PC1 Açıklanan Varyans: %72.96
+2026-11-30 21:28:00.773 [main] INFO  com.odev.irispca.IrisPcaApplication - PC2 Açıklanan Varyans: %22.85
+2026-11-30 21:28:00.773 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: PcaVisualization.visualizeAll(..)
+2026-11-30 21:28:01.515 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: PcaVisualization.visualizeAll(..) | Execution Time: 741.904 ms
+2026-11-30 21:28:01.516 [main] INFO  com.odev.irispca.IrisPcaApplication - --- Hata Yönetimi (ExceptionAspect) Test Ediliyor ---
+2026-11-30 21:28:01.516 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.loadDataset(..)
+2026-11-30 21:28:01.517 [main] ERROR c.o.irispca.aspect.ExceptionAspect - [EXCEPTION LOG] Metot: IrisPcaServiceImpl.loadDataset(..) | Hata Türü: java.lang.IllegalArgumentException | Mesaj: Veri seti bulunamadı: olmayan_dosya.csv
+2026-11-30 21:28:01.517 [main] ERROR c.o.i.aspect.LoggingAndPerfAspect - [ABORT] Metot hata ile sonlandı: IrisPcaServiceImpl.loadDataset(..) | Geçen Süre: 0.989 ms
+2026-11-30 21:28:01.518 [main] INFO  com.odev.irispca.IrisPcaApplication - --- Hata Aspect tarafından yakalanıp loglandı, uygulama güvenle devam ediyor ---
+2026-11-30 21:28:01.518 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - 
+==================== PERFORMANS METRİKLERİ RAPORU ====================
+Metot Adı                                     | Count      | Total Time (ms) | Avg Time (ms)  
+-----------------------------------------------------------------------------------------------
+IrisPcaServiceImpl.applyPca(..)               | 1          | 30.134          | 30.134         
+PcaVisualization.visualizeAll(..)             | 1          | 741.904         | 741.904        
+IrisPcaServiceImpl.preprocessData(..)         | 1          | 0.301           | 0.301          
+IrisPcaServiceImpl.loadDataset(..)            | 1          | 1.683           | 1.683          
+===============================================================================================
+
+2026-11-30 21:33:01.415 [main] INFO  com.odev.irispca.IrisPcaApplication - Starting IrisPcaApplication using Java 27 with PID 31036 (C:\Users\esmau\Desktop\iris-pca-aop\target\classes started by esmau in C:\Users\esmau\Desktop\iris-pca-aop)
+2026-11-30 21:33:01.417 [main] INFO  com.odev.irispca.IrisPcaApplication - No active profile set, falling back to 1 default profile: "default"
+2026-11-30 21:33:02.147 [main] INFO  com.odev.irispca.IrisPcaApplication - Started IrisPcaApplication in 1.071 seconds (process running for 1.587)
+2026-11-30 21:33:02.151 [main] INFO  com.odev.irispca.IrisPcaApplication - === IRIS PCA & AOP UYGULAMASI BAŞLATILDI ===
+2026-11-30 21:33:02.153 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.loadDataset(..)
+2026-11-30 21:33:02.156 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: IrisPcaServiceImpl.loadDataset(..) | Execution Time: 1.071 ms
+2026-11-30 21:33:02.161 [main] INFO  c.o.irispca.aspect.ValidationAspect - [VALIDATION] Ham veri kontrol ediliyor...
+2026-11-30 21:33:02.162 [main] INFO  c.o.irispca.aspect.ValidationAspect - [VALIDATION] Veri doğrulama başarılı. Toplam satır: 150
+2026-11-30 21:33:02.162 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.preprocessData(..)
+2026-11-30 21:33:02.162 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: IrisPcaServiceImpl.preprocessData(..) | Execution Time: 0.263 ms
+2026-11-30 21:33:02.164 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.applyPca(..)
+2026-11-30 21:33:02.196 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: IrisPcaServiceImpl.applyPca(..) | Execution Time: 31.733 ms
+2026-11-30 21:33:02.196 [main] INFO  com.odev.irispca.IrisPcaApplication - PC1 Açıklanan Varyans: %72.96
+2026-11-30 21:33:02.196 [main] INFO  com.odev.irispca.IrisPcaApplication - PC2 Açıklanan Varyans: %22.85
+2026-11-30 21:33:02.197 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: PcaVisualization.visualizeAll(..)
+2026-11-30 21:33:03.037 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: PcaVisualization.visualizeAll(..) | Execution Time: 839.840 ms
+2026-11-30 21:33:03.037 [main] INFO  com.odev.irispca.IrisPcaApplication - --- Hata Yönetimi (ExceptionAspect) Test Ediliyor ---
+2026-11-30 21:33:03.037 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.loadDataset(..)
+2026-11-30 21:33:03.038 [main] ERROR c.o.irispca.aspect.ExceptionAspect - [EXCEPTION LOG] Metot: IrisPcaServiceImpl.loadDataset(..) | Hata Türü: java.lang.IllegalArgumentException | Mesaj: Veri seti bulunamadı: olmayan_dosya.csv
+2026-11-30 21:33:03.039 [main] ERROR c.o.i.aspect.LoggingAndPerfAspect - [ABORT] Metot hata ile sonlandı: IrisPcaServiceImpl.loadDataset(..) | Geçen Süre: 1.472 ms
+2026-11-30 21:33:03.039 [main] INFO  com.odev.irispca.IrisPcaApplication - --- Hata Aspect tarafından yakalanıp loglandı, uygulama güvenle devam ediyor ---
+2026-11-30 21:33:03.040 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - 
+==================== PERFORMANS METRİKLERİ RAPORU ====================
+Metot Adı                                     | Count      | Total Time (ms) | Avg Time (ms)  
+-----------------------------------------------------------------------------------------------
+IrisPcaServiceImpl.applyPca(..)               | 1          | 31.733          | 31.733         
+PcaVisualization.visualizeAll(..)             | 1          | 839.840         | 839.840        
+IrisPcaServiceImpl.preprocessData(..)         | 1          | 0.263           | 0.263          
+IrisPcaServiceImpl.loadDataset(..)            | 1          | 1.071           | 1.071          
+===============================================================================================
+
+2026-11-30 21:37:15.690 [main] INFO  com.odev.irispca.IrisPcaApplication - Starting IrisPcaApplication using Java 27 with PID 36904 (C:\Users\esmau\Desktop\iris-pca-aop\target\classes started by esmau in C:\Users\esmau\Desktop\iris-pca-aop)
+2026-11-30 21:37:15.693 [main] INFO  com.odev.irispca.IrisPcaApplication - No active profile set, falling back to 1 default profile: "default"
+2026-11-30 21:37:16.428 [main] INFO  com.odev.irispca.IrisPcaApplication - Started IrisPcaApplication in 1.107 seconds (process running for 1.684)
+2026-11-30 21:37:16.432 [main] INFO  com.odev.irispca.IrisPcaApplication - === IRIS PCA & AOP UYGULAMASI BAŞLATILDI ===
+2026-11-30 21:37:16.435 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.loadDataset(..)
+2026-11-30 21:37:16.438 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: IrisPcaServiceImpl.loadDataset(..) | Execution Time: 1.136 ms
+2026-11-30 21:37:16.445 [main] INFO  c.o.irispca.aspect.ValidationAspect - [VALIDATION] Ham veri kontrol ediliyor...
+2026-11-30 21:37:16.445 [main] INFO  c.o.irispca.aspect.ValidationAspect - [VALIDATION] Veri doğrulama başarılı. Toplam satır: 150
+2026-11-30 21:37:16.446 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.preprocessData(..)
+2026-11-30 21:37:16.446 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: IrisPcaServiceImpl.preprocessData(..) | Execution Time: 0.268 ms
+2026-11-30 21:37:16.448 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.applyPca(..)
+2026-11-30 21:37:16.479 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: IrisPcaServiceImpl.applyPca(..) | Execution Time: 30.540 ms
+2026-11-30 21:37:16.479 [main] INFO  com.odev.irispca.IrisPcaApplication - PC1 Açıklanan Varyans: %72.96
+2026-11-30 21:37:16.479 [main] INFO  com.odev.irispca.IrisPcaApplication - PC2 Açıklanan Varyans: %22.85
+2026-11-30 21:37:16.480 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: PcaVisualization.visualizeAll(..)
+2026-11-30 21:37:17.269 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: PcaVisualization.visualizeAll(..) | Execution Time: 789.405 ms
+2026-11-30 21:37:17.270 [main] INFO  com.odev.irispca.IrisPcaApplication - --- Hata Yönetimi (ExceptionAspect) Test Ediliyor ---
+2026-11-30 21:37:17.270 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.loadDataset(..)
+2026-11-30 21:37:17.270 [main] ERROR c.o.irispca.aspect.ExceptionAspect - [EXCEPTION LOG] Metot: IrisPcaServiceImpl.loadDataset(..) | Hata Türü: java.lang.IllegalArgumentException | Mesaj: Veri seti bulunamadı: olmayan_dosya.csv
+2026-11-30 21:37:17.271 [main] ERROR c.o.i.aspect.LoggingAndPerfAspect - [ABORT] Metot hata ile sonlandı: IrisPcaServiceImpl.loadDataset(..) | Geçen Süre: 0.761 ms
+2026-11-30 21:37:17.271 [main] INFO  com.odev.irispca.IrisPcaApplication - --- Hata Aspect tarafından yakalanıp loglandı, uygulama güvenle devam ediyor ---
+2026-11-30 21:37:17.272 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - 
+==================== PERFORMANS METRİKLERİ RAPORU ====================
+Metot Adı                                     | Count      | Total Time (ms) | Avg Time (ms)  
+-----------------------------------------------------------------------------------------------
+IrisPcaServiceImpl.applyPca(..)               | 1          | 30.540          | 30.540         
+PcaVisualization.visualizeAll(..)             | 1          | 789.405         | 789.405        
+IrisPcaServiceImpl.preprocessData(..)         | 1          | 0.268           | 0.268          
+IrisPcaServiceImpl.loadDataset(..)            | 1          | 1.136           | 1.136          
+===============================================================================================
+
+2026-11-30 22:04:37.550 [main] INFO  com.odev.irispca.IrisPcaApplication - Starting IrisPcaApplication using Java 27 with PID 38736 (C:\Users\esmau\Desktop\iris-pca-aop-odev\target\classes started by esmau in C:\Users\esmau\Desktop\iris-pca-aop-odev)
+2026-11-30 22:04:37.552 [main] INFO  com.odev.irispca.IrisPcaApplication - No active profile set, falling back to 1 default profile: "default"
+2026-11-30 22:04:38.423 [main] INFO  com.odev.irispca.IrisPcaApplication - Started IrisPcaApplication in 1.261 seconds (process running for 1.865)
+2026-11-30 22:04:38.428 [main] INFO  com.odev.irispca.IrisPcaApplication - === IRIS PCA & AOP UYGULAMASI BAŞLATILDI ===
+2026-11-30 22:04:38.431 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.loadDataset(..)
+2026-11-30 22:04:38.435 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: IrisPcaServiceImpl.loadDataset(..) | Execution Time: 1.721 ms
+2026-11-30 22:04:38.439 [main] INFO  com.odev.irispca.IrisPcaApplication - === VERİ SETİ KAPSAMI ===
+2026-11-30 22:04:38.439 [main] INFO  com.odev.irispca.IrisPcaApplication - Toplam Örnek Sayısı: 150 | Özellik Sayısı: 4 (sepal_length, sepal_width, petal_length, petal_width)
+2026-11-30 22:04:38.439 [main] INFO  com.odev.irispca.IrisPcaApplication - Sınıf Dağılımı -> Iris-setosa: 50, Iris-versicolor: 50, Iris-virginica: 50
+2026-11-30 22:04:38.444 [main] INFO  c.o.irispca.aspect.ValidationAspect - [VALIDATION] Ham veri kontrol ediliyor...
+2026-11-30 22:04:38.444 [main] INFO  c.o.irispca.aspect.ValidationAspect - [VALIDATION] Veri doğrulama başarılı. Toplam satır: 150
+2026-11-30 22:04:38.444 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.preprocessData(..)
+2026-11-30 22:04:38.445 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: IrisPcaServiceImpl.preprocessData(..) | Execution Time: 0.379 ms
+2026-11-30 22:04:38.447 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.applyPca(..)
+2026-11-30 22:04:38.487 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: IrisPcaServiceImpl.applyPca(..) | Execution Time: 38.928 ms
+2026-11-30 22:04:38.487 [main] INFO  com.odev.irispca.IrisPcaApplication - PC1 Açıklanan Varyans: %72.96
+2026-11-30 22:04:38.487 [main] INFO  com.odev.irispca.IrisPcaApplication - PC2 Açıklanan Varyans: %22.85
+2026-11-30 22:04:38.487 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: PcaVisualization.visualizeAll(..)
+2026-11-30 22:04:39.167 [main] INFO  com.odev.irispca.IrisPcaApplication - Starting IrisPcaApplication using Java 27 with PID 13996 (C:\Users\esmau\Desktop\iris-pca-aop-odev\target\classes started by esmau in C:\Users\esmau\Desktop\iris-pca-aop-odev)
+2026-11-30 22:04:39.169 [main] INFO  com.odev.irispca.IrisPcaApplication - No active profile set, falling back to 1 default profile: "default"
+2026-11-30 22:04:39.517 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: PcaVisualization.visualizeAll(..) | Execution Time: 1029.510 ms
+2026-11-30 22:04:39.518 [main] INFO  com.odev.irispca.IrisPcaApplication - --- Hata Yönetimi (ExceptionAspect) Test Ediliyor ---
+2026-11-30 22:04:39.518 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.loadDataset(..)
+2026-11-30 22:04:39.520 [main] ERROR c.o.irispca.aspect.ExceptionAspect - [EXCEPTION LOG] Metot: IrisPcaServiceImpl.loadDataset(..) | Hata Türü: java.lang.IllegalArgumentException | Mesaj: Veri seti bulunamadı: olmayan_dosya.csv
+2026-11-30 22:04:39.520 [main] ERROR c.o.i.aspect.LoggingAndPerfAspect - [ABORT] Metot hata ile sonlandı: IrisPcaServiceImpl.loadDataset(..) | Geçen Süre: 1.824 ms
+2026-11-30 22:04:39.520 [main] INFO  com.odev.irispca.IrisPcaApplication - --- Hata Aspect tarafından yakalanıp loglandı, uygulama güvenle devam ediyor ---
+2026-11-30 22:04:39.521 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - 
+==================== PERFORMANS METRİKLERİ RAPORU ====================
+Metot Adı                                     | Count      | Total Time (ms) | Avg Time (ms)  
+-----------------------------------------------------------------------------------------------
+IrisPcaServiceImpl.applyPca(..)               | 1          | 38.928          | 38.928         
+PcaVisualization.visualizeAll(..)             | 1          | 1029.510        | 1029.510       
+IrisPcaServiceImpl.preprocessData(..)         | 1          | 0.379           | 0.379          
+IrisPcaServiceImpl.loadDataset(..)            | 1          | 1.721           | 1.721          
+===============================================================================================
+
+2026-11-30 22:04:39.984 [main] INFO  com.odev.irispca.IrisPcaApplication - Started IrisPcaApplication in 1.208 seconds (process running for 1.757)
+2026-11-30 22:04:39.988 [main] INFO  com.odev.irispca.IrisPcaApplication - === IRIS PCA & AOP UYGULAMASI BAŞLATILDI ===
+2026-11-30 22:04:39.990 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.loadDataset(..)
+2026-11-30 22:04:39.993 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: IrisPcaServiceImpl.loadDataset(..) | Execution Time: 1.239 ms
+2026-11-30 22:04:39.996 [main] INFO  com.odev.irispca.IrisPcaApplication - === VERİ SETİ KAPSAMI ===
+2026-11-30 22:04:39.996 [main] INFO  com.odev.irispca.IrisPcaApplication - Toplam Örnek Sayısı: 150 | Özellik Sayısı: 4 (sepal_length, sepal_width, petal_length, petal_width)
+2026-11-30 22:04:39.996 [main] INFO  com.odev.irispca.IrisPcaApplication - Sınıf Dağılımı -> Iris-setosa: 50, Iris-versicolor: 50, Iris-virginica: 50
+2026-11-30 22:04:40.001 [main] INFO  c.o.irispca.aspect.ValidationAspect - [VALIDATION] Ham veri kontrol ediliyor...
+2026-11-30 22:04:40.001 [main] INFO  c.o.irispca.aspect.ValidationAspect - [VALIDATION] Veri doğrulama başarılı. Toplam satır: 150
+2026-11-30 22:04:40.001 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.preprocessData(..)
+2026-11-30 22:04:40.002 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: IrisPcaServiceImpl.preprocessData(..) | Execution Time: 0.320 ms
+2026-11-30 22:04:40.004 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.applyPca(..)
+2026-11-30 22:04:40.037 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: IrisPcaServiceImpl.applyPca(..) | Execution Time: 32.693 ms
+2026-11-30 22:04:40.037 [main] INFO  com.odev.irispca.IrisPcaApplication - PC1 Açıklanan Varyans: %72.96
+2026-11-30 22:04:40.037 [main] INFO  com.odev.irispca.IrisPcaApplication - PC2 Açıklanan Varyans: %22.85
+2026-11-30 22:04:40.038 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: PcaVisualization.visualizeAll(..)
+2026-11-30 22:04:40.942 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [END] Metot tamamlandı: PcaVisualization.visualizeAll(..) | Execution Time: 904.487 ms
+2026-11-30 22:04:40.943 [main] INFO  com.odev.irispca.IrisPcaApplication - --- Hata Yönetimi (ExceptionAspect) Test Ediliyor ---
+2026-11-30 22:04:40.943 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - [START] Metot çalışmaya başladı: IrisPcaServiceImpl.loadDataset(..)
+2026-11-30 22:04:40.945 [main] ERROR c.o.irispca.aspect.ExceptionAspect - [EXCEPTION LOG] Metot: IrisPcaServiceImpl.loadDataset(..) | Hata Türü: java.lang.IllegalArgumentException | Mesaj: Veri seti bulunamadı: olmayan_dosya.csv
+2026-11-30 22:04:40.945 [main] ERROR c.o.i.aspect.LoggingAndPerfAspect - [ABORT] Metot hata ile sonlandı: IrisPcaServiceImpl.loadDataset(..) | Geçen Süre: 1.765 ms
+2026-11-30 22:04:40.945 [main] INFO  com.odev.irispca.IrisPcaApplication - --- Hata Aspect tarafından yakalanıp loglandı, uygulama güvenle devam ediyor ---
+2026-11-30 22:04:40.946 [main] INFO  c.o.i.aspect.LoggingAndPerfAspect - 
+==================== PERFORMANS METRİKLERİ RAPORU ====================
+Metot Adı                                     | Count      | Total Time (ms) | Avg Time (ms)  
+-----------------------------------------------------------------------------------------------
+IrisPcaServiceImpl.applyPca(..)               | 1          | 32.693          | 32.693         
+PcaVisualization.visualizeAll(..)             | 1          | 904.487         | 904.487        
+IrisPcaServiceImpl.preprocessData(..)         | 1          | 0.320           | 0.320          
+IrisPcaServiceImpl.loadDataset(..)            | 1          | 1.239           | 1.239          
+===============================================================================================
+
